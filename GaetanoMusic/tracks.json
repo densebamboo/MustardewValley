@@ -1,0 +1,13 @@
+[
+  {
+    "Id": "gaetanotheme",
+    "Filepath": "assets/gaetanotheme.wav",
+    "Category": "Music",
+    "Settings": {
+      "Loop": true,
+      "LoopStart": 0.0,
+      "LoopEnd": 71.0,
+      "AddToJukebox": true
+    }
+  }
+]

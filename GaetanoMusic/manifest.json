@@ -1,0 +1,10 @@
+{
+  "Name": "Gaetano NPC Music",
+  "Author": "dense bamboo",
+  "Version": "1.0.0",
+  "Description": "Adds Gaetano puts Mustard on his Nachos to the jukebox",
+  "UniqueID": "densebamboo.GaetanoMusic",
+  "ContentPackFor": {
+    "UniqueID": "ZeroMeters.SAAT.Mod"
+  }
+}

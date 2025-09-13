@@ -1,0 +1,8 @@
+{
+  "spring": "610 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/1630 Saloon 26 18 2/2200 BusStop -1 23 3",
+  "summer": "610 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/1630 Saloon 26 18 2/2200 BusStop -1 23 3",
+  "fall": "610 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/1630 Saloon 26 18 2/2200 BusStop -1 23 3",
+  "winter": "610 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/1630 Saloon 26 18 2/2200 BusStop -1 23 3",
+  "rain": "610 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/2200 BusStop -1 23 3",
+  "marriage_Mon": "900 Saloon 4 19 2/1200 Town 48 70 3/1230 Town 52 64 0/1255 Town 49 54 1/1300 Town 109 56 1/1330 Town 97 81 0/1400 Town 108 92 0/1430 Town 55 85 1/1500 Town 19 90 0/1530 Town 13 87 0/1630 Farm 63 15 2/2030 BusStop -1 23 3"
+}

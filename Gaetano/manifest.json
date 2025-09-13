@@ -1,0 +1,11 @@
+{
+  "Name": "Gaetano NPC",
+  "Author": "dense bamboo",
+  "Version": "1.0.0",
+  "Description": "Adds Gaetano, who eats mustard and Italian Attacks JP.",
+  "UniqueID": "densebamboo.GaetanoNPC",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.8.0"
+  }
+}

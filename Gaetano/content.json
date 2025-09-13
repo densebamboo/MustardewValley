@@ -1,0 +1,192 @@
+{
+  "Format": "2.8.0",
+  "Changes": [
+    {
+      "LogName": "Ensure Gaetano shows in Social tab",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "Gaetano": {
+          "DisplayName": "Gaetano",
+          "HomeRegion": "Town",
+          "CanSocialize": true,
+          "CanBeRomanced": true
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/NPCDispositions",
+      "Entries": {
+        "Gaetano": "adult/rude/shy/negative/male/datable//Other/fall 10/null/Town 48 70/Gaetano"
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Gaetano",
+      "FromFile": "assets/Characters/Gaetano.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/Gaetano",
+      "FromFile": "assets/Portraits/Gaetano.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Dialogue/Gaetano",
+      "FromFile": "data/Dialogue/Gaetano.json"
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Schedules/Gaetano",
+      "FromFile": "data/Schedule.json"
+    },
+    {
+      "Action": "Load",
+      "Target": "assets/gaemustard",
+      "FromFile": "assets/gaemustard.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "2304": {
+          "Name": "Mustard",
+          "Price": 150,
+          "Edibility": 20,
+          "IsDrink": true,
+          "Type": "Basic",
+          "Category": -26,
+          "DisplayName": "Mustard",
+          "Description": "A tangy condiment that Gaetano can’t live without.",
+          "Texture": "assets/gaemustard",
+          "SpriteIndex": 0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries": {
+        "Gaetano": "Is that... MUSTARD!?/2304/I guess that’s fine, but it ain’t mustard./167 206 224/Hmph.//Bleh.//The hell is this?! Where's the mustard?/-5 -6 -7 -8 -9 -12 -14 -15 -16 -19 -20 -21 -22 -23 -24 -25 -26 -27 -28 -29 -30 -31 -32 -33 -34 -35 -36 -37 -38 -39 -40 -41 -42 -43 -44 -45 -46 -47 -48 -49 -50 -51 -52 -53 -54 -55 -56 -57 -58 -59 -60 -61 -62 -63 -64 -65 -66 -67 -68 -69 -70 -71 -72 -73 -74 -75 -76 -77 -78 -79 -80 -81 -82 -83 -84 -85 -86 -87 -88 -89 -90 -91 -92 -93 -94 -95 -96 -97 -98 -99 -100 60 62 64 66 68 70 72 74 80 82 84 86 140 166 168 169 170 171 172 173 174 279 373 392 394 395 396 397 398 406 407 408 412 413 414 421 422 430 446 459 613 634 635 636 637 638 724 787 797 812 852 855 873 915 918 920 921 922 923 924 926 934 935 936 937 939 940 941 942 943 944 945 946 947 948 949 954 956 959 965"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [
+        "Saloon",
+        "Items"
+      ],
+      "Entries": {
+        "ShopInject.Mustard": {
+          "Id": "ShopInject.Mustard",
+          "ItemId": "(O)2304",
+          "Price": 300,
+          "Stock": -1,
+          "IgnoreShopPriceModifiers": true
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "ShopInject.Mustard",
+          "AfterId": "(O)346"
+        }
+      ]
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/JukeboxTracks",
+      "PatchMode": "Merge",
+      "Entries": {
+        "gaetanotheme": {
+          "Name": "Gaetano puts Mustard on his Nachos",
+          "Texture": null,
+          "TextureIndex": -1
+        }
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Mods/Luke.GaetanoMustardCrop/mustardseeds",
+      "FromFile": "assets/mustardseeds.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Mods/Luke.GaetanoMustardCrop/mustard_crops",
+      "FromFile": "assets/mustard_crops.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Crops",
+      "Entries": {
+        "2305": {
+          "Seasons": [
+            "spring",
+            "summer"
+          ],
+          "DaysInPhase": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "RegrowDays": 5,
+          "HarvestItemId": "2304",
+          "Texture": "Mods/Luke.GaetanoMustardCrop/mustard_crops",
+          "SpriteIndex": 0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "2305": {
+          "Name": "Mustard Seeds",
+          "DisplayName": "Mustard Seeds",
+          "Description": "Plant in spring or summer. Takes 10 days to mature, then regrows every 5 days.",
+          "Type": "Seed",
+          "Category": -74,
+          "Edibility": -300,
+          "Price": 150,
+          "Texture": "Mods/Luke.GaetanoMustardCrop/mustardseeds",
+          "SpriteIndex": 1
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "2305": {
+          "Texture": "Mods/Luke.GaetanoMustardCrop/mustardseeds",
+          "SpriteIndex": 0
+        }
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [
+        "SeedShop",
+        "Items"
+      ],
+      "Entries": {
+        "ShopInject.MustardSeeds": {
+          "Id": "ShopInject.MustardSeeds",
+          "ItemId": "(O)2305",
+          "Price": 150,
+          "Stock": -1,
+          "Condition": "SEASON Spring Summer"
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "ShopInject.MustardSeeds",
+          "BeforeId": "(O)473"
+        }
+      ]
+    }
+  ]
+}
